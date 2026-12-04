@@ -1,0 +1,40 @@
+=== python -m unittest discover -s task1 -p verify_*.py -v ===
+test_outputs_exist_and_reconcile (verify_task1.TestTask1Orders.test_outputs_exist_and_reconcile) ... ok
+test_priority_order_on_synthetic_fixture (verify_task1.TestTask1Orders.test_priority_order_on_synthetic_fixture)
+Verify DUPLICATE > STATUS > MISSING_AMOUNT > NEGATIVE_AMOUNT > CURRENCY. ... ok
+test_specific_edge_cases_in_source (verify_task1.TestTask1Orders.test_specific_edge_cases_in_source) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.007s
+
+OK
+
+=== python -m unittest discover -s task2/tests -p test_*.py -v ===
+test_batch_isolation_extra_fields_order_and_voucher (test_v1.TestPaymentV1.test_batch_isolation_extra_fields_order_and_voucher) ... ok
+test_cli_file_and_stdin_with_sample_v1 (test_v1.TestPaymentV1.test_cli_file_and_stdin_with_sample_v1) ... ok
+test_discount_threshold_560000_vs_560001 (test_v1.TestPaymentV1.test_discount_threshold_560000_vs_560001) ... ok
+test_floor_rounding_and_discount_cap (test_v1.TestPaymentV1.test_floor_rounding_and_discount_cap) ... ok
+test_free_shipping_threshold_and_no_discount_on_shipping (test_v1.TestPaymentV1.test_free_shipping_threshold_and_no_discount_on_shipping) ... ok
+test_invalid_inputs_rejected (test_v1.TestPaymentV1.test_invalid_inputs_rejected) ... ok
+test_max_boundary_1_billion (test_v1.TestPaymentV1.test_max_boundary_1_billion) ... ok
+test_zero_subtotal_and_shipping (test_v1.TestPaymentV1.test_zero_subtotal_and_shipping) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.104s
+
+OK
+
+=== python -m unittest discover -s task3/tests -p test_*.py -v ===
+test_backward_compatibility_with_v1_when_eligible_equals_subtotal (test_v2.TestPaymentV2.test_backward_compatibility_with_v1_when_eligible_equals_subtotal) ... ok
+test_batch_isolation_and_output_schema (test_v2.TestPaymentV2.test_batch_isolation_and_output_schema) ... ok
+test_cli_file_and_stdin_with_sample_v2 (test_v2.TestPaymentV2.test_cli_file_and_stdin_with_sample_v2) ... ok
+test_cross_threshold_scenarios (test_v2.TestPaymentV2.test_cross_threshold_scenarios) ... ok
+test_eligible_invalid_inputs (test_v2.TestPaymentV2.test_eligible_invalid_inputs) ... ok
+test_eligible_threshold_560000_vs_560001 (test_v2.TestPaymentV2.test_eligible_threshold_560000_vs_560001) ... ok
+test_eligible_zero_and_large_subtotal (test_v2.TestPaymentV2.test_eligible_zero_and_large_subtotal) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.107s
+
+OK
+
